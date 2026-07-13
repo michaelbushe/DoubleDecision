@@ -50,10 +50,16 @@ void main() {
   _drawMotif(mono, scale: 0.25, monochrome: true);
   File('assets/icon/icon_monochrome.png').writeAsBytesSync(img.encodePng(mono));
 
-  stdout.writeln('Wrote assets/icon/{icon,icon_foreground,icon_monochrome}.png');
+  stdout.writeln(
+    'Wrote assets/icon/{icon,icon_foreground,icon_monochrome}.png',
+  );
 }
 
-void _drawMotif(img.Image im, {required double scale, bool monochrome = false}) {
+void _drawMotif(
+  img.Image im, {
+  required double scale,
+  bool monochrome = false,
+}) {
   final cx = size / 2;
   final cy = size / 2;
   final r = size * scale; // ring radius
@@ -70,27 +76,53 @@ void _drawMotif(img.Image im, {required double scale, bool monochrome = false}) 
     final a = i * math.pi / 4;
     final x = cx + r * math.sin(a);
     final y = cy - r * math.cos(a);
-    img.fillCircle(im,
-        x: x.round(), y: y.round(), radius: (size * 0.018).round(), color: ringColor);
+    img.fillCircle(
+      im,
+      x: x.round(),
+      y: y.round(),
+      radius: (size * 0.018).round(),
+      color: ringColor,
+    );
   }
 
   // Central target (the central decision).
-  img.fillCircle(im,
-      x: cx.round(), y: cy.round(), radius: (size * 0.11).round(), color: centerColor);
+  img.fillCircle(
+    im,
+    x: cx.round(),
+    y: cy.round(),
+    radius: (size * 0.11).round(),
+    color: centerColor,
+  );
 
   // Peripheral sign (the peripheral decision): a filled marker on the ring,
   // upper-right, with a white outline so it reads on any background.
   final sa = math.pi / 4; // north-east
   final sx = cx + r * math.sin(sa);
   final sy = cy - r * math.cos(sa);
-  img.fillCircle(im,
-      x: sx.round(), y: sy.round(), radius: (size * 0.075).round(), color: white);
-  img.fillCircle(im,
-      x: sx.round(), y: sy.round(), radius: (size * 0.055).round(), color: signColor);
+  img.fillCircle(
+    im,
+    x: sx.round(),
+    y: sy.round(),
+    radius: (size * 0.075).round(),
+    color: white,
+  );
+  img.fillCircle(
+    im,
+    x: sx.round(),
+    y: sy.round(),
+    radius: (size * 0.055).round(),
+    color: signColor,
+  );
 }
 
 void _thickCircle(
-    img.Image im, double cx, double cy, double r, double stroke, img.Color color) {
+  img.Image im,
+  double cx,
+  double cy,
+  double r,
+  double stroke,
+  img.Color color,
+) {
   final rOuter = (r + stroke / 2).round();
   final rInner = (r - stroke / 2).round();
   for (var y = -rOuter; y <= rOuter; y++) {
