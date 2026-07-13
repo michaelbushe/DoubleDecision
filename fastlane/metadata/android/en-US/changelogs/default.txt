@@ -1,0 +1,6 @@
+First release.
+- Adaptive Double Decision speed-of-processing task
+- 20 levels; central vehicle + peripheral sign decisions
+- Core + booster training protocol tracker
+- Progress charts, best score, and streaks
+- Fully offline; no accounts, ads, or tracking

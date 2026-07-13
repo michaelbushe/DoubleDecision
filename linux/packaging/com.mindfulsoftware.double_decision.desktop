@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Double Decision
+GenericName=Brain Training
+Comment=Adaptive speed-of-processing (Useful Field of View) brain training
+Exec=double_decision
+Icon=com.mindfulsoftware.double_decision
+Terminal=false
+Categories=Education;
+Keywords=brain;training;cognitive;memory;attention;dementia;speed;
+StartupNotify=true
+StartupWMClass=double_decision

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AppStream metadata for Linux stores (Snap Store, Flathub, GNOME Software). -->
+<component type="desktop-application">
+  <id>com.mindfulsoftware.double_decision</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>Apache-2.0</project_license>
+
+  <name>Double Decision</name>
+  <summary>Adaptive speed-of-processing brain training</summary>
+  <developer id="com.mindfulsoftware">
+    <name>Mindful Software</name>
+  </developer>
+
+  <description>
+    <p>
+      Double Decision is a free, open-source reimplementation of the
+      speed-of-processing (Useful Field of View) cognitive-training task
+      studied in the ACTIVE trial, whose 20-year follow-up linked speed
+      training plus booster sessions to a lower risk of a dementia diagnosis.
+    </p>
+    <p>
+      A scene flashes for a fraction of a second. You report which vehicle you
+      saw in the centre and where a Route 66 sign appeared in the periphery.
+      The exposure time adapts to your performance, so the task always sits at
+      the edge of what you can do.
+    </p>
+    <p>Features:</p>
+    <ul>
+      <li>Adaptive staircase on exposure time with a personalised threshold</li>
+      <li>Twenty levels scaling distractors, eccentricity and clutter</li>
+      <li>Tracks the study's core sessions plus year-1 and year-3 boosters</li>
+      <li>Progress charts, best score and streaks</li>
+      <li>Fully offline: no accounts, no network, no tracking</li>
+    </ul>
+    <p>
+      This app is not a medical device and is not affiliated with the ACTIVE
+      investigators or BrainHQ / Posit Science.
+    </p>
+  </description>
+
+  <launchable type="desktop-id">com.mindfulsoftware.double_decision.desktop</launchable>
+
+  <categories>
+    <category>Education</category>
+  </categories>
+
+  <keywords>
+    <keyword>brain</keyword>
+    <keyword>training</keyword>
+    <keyword>cognitive</keyword>
+    <keyword>memory</keyword>
+    <keyword>attention</keyword>
+  </keywords>
+
+  <content_rating type="oars-1.1"/>
+
+  <url type="homepage">https://github.com/michaelbushe/DoubleDecision</url>
+  <url type="bugtracker">https://github.com/michaelbushe/DoubleDecision/issues</url>
+  <url type="vcs-browser">https://github.com/michaelbushe/DoubleDecision</url>
+
+  <releases>
+    <release version="1.0.0" date="2026-07-13">
+      <description>
+        <p>First release: adaptive Double Decision task, 20 levels, protocol tracker, and progress tracking.</p>
+      </description>
+    </release>
+  </releases>
+</component>
