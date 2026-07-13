@@ -1,0 +1,15 @@
+# Copy this file to android/key.properties and fill in your upload-key details
+# to produce a signed release build/bundle for Google Play.
+#
+# Generate an upload keystore (once):
+#   keytool -genkey -v -keystore upload-keystore.jks \
+#     -keyalg RSA -keysize 2048 -validity 10000 -alias upload
+#
+# Keep the .jks file and this file OUT of version control (both are gitignored).
+# In CI, write these values from repository secrets instead of committing them.
+
+storePassword=your-store-password
+keyPassword=your-key-password
+keyAlias=upload
+# Absolute path, or a path relative to the android/app directory.
+storeFile=/absolute/path/to/upload-keystore.jks

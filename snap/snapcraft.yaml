@@ -1,0 +1,33 @@
+name: double-decision
+base: core22
+version: '1.0.0'
+summary: Adaptive speed-of-processing brain training
+description: |
+  Double Decision is a free, open-source reimplementation of the
+  speed-of-processing (Useful Field of View) cognitive-training task studied
+  in the ACTIVE trial, whose 20-year follow-up linked speed training plus
+  booster sessions to a lower risk of a dementia diagnosis.
+
+  A scene flashes for a fraction of a second: you report which vehicle you
+  saw in the centre and where a Route 66 sign appeared in the periphery. The
+  exposure time adapts to your performance. Twenty levels increase the
+  difficulty, and the app tracks the study's core + booster protocol.
+
+  This app is not a medical device and is not affiliated with the ACTIVE
+  investigators or BrainHQ / Posit Science.
+
+grade: stable
+confinement: strict
+
+apps:
+  double-decision:
+    command: double_decision
+    extensions: [gnome]
+    plugs:
+      - home
+
+parts:
+  double-decision:
+    source: .
+    plugin: flutter
+    flutter-target: lib/main.dart

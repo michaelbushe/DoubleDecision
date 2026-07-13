@@ -156,6 +156,20 @@ The game logic (`models/`, `game/`) is pure Dart with no Flutter UI
 dependencies and injectable randomness/clock, so it is fully unit-tested and
 deterministic.
 
+## Releasing to the app stores
+
+The project is configured for submission to **Google Play, the Apple App Store
+(iOS + macOS), the Microsoft Store, and the Snap Store**, plus a hosted PWA:
+per-platform icons and splash screens, app identifiers, iOS/macOS privacy
+manifests, an Android release-signing scaffold, MSIX and Snap packaging, store
+listing copy, privacy policy, data-safety answers, fastlane metadata, and a
+tag-triggered release workflow.
+
+See **[RELEASING.md](RELEASING.md)** for the full per-store walkthrough, and the
+[`store/`](store/) folder for listing copy, the privacy policy, and the
+data-safety answers. The remaining steps need your own developer accounts and
+signing credentials, which are never committed.
+
 ## Contributing
 
 Contributions are very welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). Good

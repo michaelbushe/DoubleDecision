@@ -1,11 +1,11 @@
 {
-    "name": "double_decision",
-    "short_name": "double_decision",
+    "name": "Double Decision",
+    "short_name": "Double Decision",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "Open-source cross-platform reimplementation of the Double Decision speed-of-processing cognitive training task.",
+    "background_color": "#2563EB",
+    "theme_color": "#2563EB",
+    "description": "Free, open-source speed-of-processing brain training. Flash a scene, recall the vehicle and where the sign appeared. Adaptive, offline, no tracking.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

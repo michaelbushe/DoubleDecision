@@ -49,6 +49,61 @@ dev_dependencies:
   # rules and activating additional ones.
   flutter_lints: ^6.0.0
 
+  # Release/packaging tooling.
+  image: ^4.3.0 # pure-Dart icon generation (tool/generate_icons.dart)
+  flutter_launcher_icons: ^0.14.1 # per-platform launcher icons
+  flutter_native_splash: ^2.4.3 # per-platform splash screens
+  msix: ^3.16.7 # Microsoft Store packaging (Windows)
+
+# Configuration for flutter_launcher_icons.
+# Regenerate with: dart run flutter_launcher_icons
+flutter_launcher_icons:
+  image_path: "assets/icon/icon.png"
+  android: true
+  adaptive_icon_background: "#2563EB"
+  adaptive_icon_foreground: "assets/icon/icon_foreground.png"
+  adaptive_icon_monochrome: "assets/icon/icon_monochrome.png"
+  min_sdk_android: 21
+  ios: true
+  remove_alpha_ios: true
+  web:
+    generate: true
+    background_color: "#2563EB"
+    theme_color: "#2563EB"
+  windows:
+    generate: true
+    icon_size: 256
+  macos:
+    generate: true
+
+# Configuration for flutter_native_splash.
+# Regenerate with: dart run flutter_native_splash:create
+flutter_native_splash:
+  color: "#2563EB"
+  image: "assets/icon/icon_foreground.png"
+  color_dark: "#10151C"
+  image_dark: "assets/icon/icon_foreground.png"
+  android_12:
+    color: "#2563EB"
+    image: "assets/icon/icon_foreground.png"
+    color_dark: "#10151C"
+  web: false
+
+# Configuration for the `msix` package (Microsoft Store packaging).
+# Build a Store-ready package with:
+#   dart run msix:create --store
+# NOTE: identity_name and publisher must match your reservation in Partner
+# Center before you can upload. See RELEASING.md.
+msix_config:
+  display_name: Double Decision
+  publisher_display_name: Mindful Software
+  identity_name: com.mindfulsoftware.DoubleDecision
+  msix_version: 1.0.0.0
+  logo_path: assets/icon/icon.png
+  # Offline app: request no capabilities beyond the default runFullTrust.
+  capabilities: ""
+  store: true
+
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
 

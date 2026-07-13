@@ -89,13 +89,13 @@ BEGIN
     BEGIN
         BLOCK "040904e4"
         BEGIN
-            VALUE "CompanyName", "com.mindfulsoftware" "\0"
-            VALUE "FileDescription", "double_decision" "\0"
+            VALUE "CompanyName", "Mindful Software" "\0"
+            VALUE "FileDescription", "Double Decision" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
-            VALUE "InternalName", "double_decision" "\0"
-            VALUE "LegalCopyright", "Copyright (C) 2026 com.mindfulsoftware. All rights reserved." "\0"
+            VALUE "InternalName", "Double Decision" "\0"
+            VALUE "LegalCopyright", "Copyright (C) 2026 Mindful Software. All rights reserved." "\0"
             VALUE "OriginalFilename", "double_decision.exe" "\0"
-            VALUE "ProductName", "double_decision" "\0"
+            VALUE "ProductName", "Double Decision" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END
